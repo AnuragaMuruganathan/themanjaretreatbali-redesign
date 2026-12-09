@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  // Images are pre-sized and compressed to WebP locally (scripts/optimize-images.mjs),
+  // so skip the Vercel Image Optimization service and its quota.
+  images: {
+    unoptimized: true,
+  },
   turbopack: {
     rules: {
       "*.css": {

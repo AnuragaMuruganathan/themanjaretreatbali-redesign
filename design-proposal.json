@@ -1,0 +1,16 @@
+{
+  "site": "themanjaretreatbali",
+  "url": "https://themanjaretreatlovinabali.com/",
+  "folder": "D:/AAA/themanjaretreatbali",
+  "industry": "retreat",
+  "date": "2026-12-09",
+  "style": { "primary": "#12 Organic Modernism", "supporting": ["#56 Frosted Glass UI"], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#72 Scroll-Triggered Animation Design"] },
+  "fonts": ["Jost"],
+  "palette": ["#0b4015", "#f8ecc8"],
+  "hero": "full-bleed crossfading photo slideshow with slow zoom, line-reveal heading bottom-left, frosted-glass booking-channel card bottom-right",
+  "sections": ["slideshow hero + glass booking card", "green text column + 3-photo asymmetric mosaic flush right", "room switcher: photo + thumb strip left, tab list right", "twin full-height facility photos with glass cards", "4x2 activity photo grid with prices", "two opposite-direction photo marquees + lightbox", "portrait photo + glass rating card left, 2x2 review grid right", "contact info / form / map three columns", "compact green footer"],
+  "motifs": ["frosted green glass panels over photos", "5px tile seams"],
+  "components": ["HeroSlideshow", "GlassBookingCard", "RoomSwitcher", "ScrollImage", "Marquee", "Lightbox", "RoomGallery", "FooterHeight"],
+  "header": "sticky solid ivory, logo + wordmark left, menu with rooms dropdown, book button right",
+  "footer": "compact deep green, logo, three link columns, address, book + WhatsApp"
+}

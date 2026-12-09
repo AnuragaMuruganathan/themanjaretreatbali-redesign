@@ -1,0 +1,34 @@
+{
+  "site": "themanjaretreatbali",
+  "originalUrl": "https://themanjaretreatlovinabali.com/",
+  "originalDomain": "themanjaretreatlovinabali.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Jost", "allowed": ["Jost"], "maxFamilies": 1 },
+  "colours": { "brand": ["#0b4015", "#f8ecc8"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#56 Frosted Glass UI"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "User: spacing between sections/tiles must not exceed 5px (--gap: 5px, sections edge to edge)",
+    "User: no play/pause buttons, no slide numbers",
+    "Logo font: Jost (RETREAT LOVINA lettering), single family site-wide"
+  ]
+}
