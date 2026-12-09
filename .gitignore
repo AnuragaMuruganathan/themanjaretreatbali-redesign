@@ -48,3 +48,6 @@ next-env.d.ts
 /qa-live
 *.log
 *.png.tmp
+
+.vercel
+.env*
